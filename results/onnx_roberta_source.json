@@ -1,0 +1,13 @@
+{
+  "model": "onnx-community/roberta_toxicity_classifier-ONNX",
+  "revision": "4fc2487e1a2092f3067c4021927239c0e19648e6",
+  "original_model": "s-nlp/roberta_toxicity_classifier",
+  "model_labels": [
+    "neutral",
+    "toxic"
+  ],
+  "positive_index": 1,
+  "mapping_fit_count": 396,
+  "elapsed_seconds": 111.0555446159999,
+  "sha256": "d8e1d641b4ea3f9d4d156e336c33b228f332ed8840b663af3d2476ff770693e8"
+}

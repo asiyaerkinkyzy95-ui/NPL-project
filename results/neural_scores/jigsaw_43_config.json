@@ -1,0 +1,16 @@
+{
+  "name": "Jigsaw RoBERTa adapted",
+  "checkpoint": "s-nlp/roberta_toxicity_classifier",
+  "epochs": 3,
+  "lr": 1e-05,
+  "batch": 16,
+  "accum": 2,
+  "length": 96,
+  "seed": 43,
+  "effective_batch": 32,
+  "elapsed_seconds": 194.66599580699994,
+  "best_checkpoint_macro_f1": 0.8172071830608416,
+  "best_checkpoint_epoch": 3,
+  "training_set": "OLID fit only",
+  "checkpoint_type": "external Jigsaw toxicity classifier"
+}

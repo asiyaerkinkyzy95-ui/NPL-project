@@ -1,0 +1,9 @@
+{
+  "chosen": "Jigsaw RoBERTa adapted (seed 42)",
+  "reference": "Jigsaw RoBERTa adapted (seed 42)",
+  "delta_pp": 0.0,
+  "paired_ci95_pp": [
+    0.0,
+    0.0
+  ]
+}

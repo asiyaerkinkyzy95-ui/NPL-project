@@ -1,0 +1,3 @@
+{'text': 'Thanks for your help', 'label': 'NOT', 'offense_score': 0.1359, 'decision_threshold': 0.4}
+{'text': 'You are an idiot', 'label': 'OFF', 'offense_score': 0.9715, 'decision_threshold': 0.4}
+{'text': 'I respectfully disagree with your opinion', 'label': 'OFF', 'offense_score': 0.4104, 'decision_threshold': 0.4}

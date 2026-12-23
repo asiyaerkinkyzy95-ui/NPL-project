@@ -1,0 +1,16 @@
+{
+  "name": "ModernBERT-base",
+  "checkpoint": "answerdotai/ModernBERT-base",
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch": 8,
+  "accum": 4,
+  "length": 96,
+  "seed": 43,
+  "effective_batch": 32,
+  "elapsed_seconds": 450.5768747740001,
+  "best_checkpoint_macro_f1": 0.8036363636363637,
+  "best_checkpoint_epoch": 1,
+  "training_set": "OLID fit only",
+  "checkpoint_type": "masked-language-model pretrained checkpoint"
+}

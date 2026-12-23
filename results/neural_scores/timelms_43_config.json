@@ -1,0 +1,16 @@
+{
+  "name": "TimeLMs 2022 base",
+  "checkpoint": "cardiffnlp/twitter-roberta-base-2022-154m",
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch": 16,
+  "accum": 2,
+  "length": 96,
+  "seed": 43,
+  "effective_batch": 32,
+  "elapsed_seconds": 198.10051736100013,
+  "best_checkpoint_macro_f1": 0.8008169735398122,
+  "best_checkpoint_epoch": 1,
+  "training_set": "OLID fit only",
+  "checkpoint_type": "masked-language-model pretrained checkpoint"
+}

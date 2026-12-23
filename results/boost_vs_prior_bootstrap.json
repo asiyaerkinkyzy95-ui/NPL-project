@@ -1,0 +1,10 @@
+{
+  "first": "Regularized logit stacking",
+  "second": "Fixed learned blend (prior)",
+  "delta_pp": 0.057505993939610534,
+  "ci95_pp": [
+    -1.8310518002809908,
+    2.049891867686411
+  ],
+  "interpretation": "Descriptive post-test comparison; not a selection criterion."
+}

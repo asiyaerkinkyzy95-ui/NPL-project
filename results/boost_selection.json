@@ -1,0 +1,99 @@
+{
+  "chosen": "Jigsaw RoBERTa adapted (seed 42)",
+  "roles": {
+    "gate_fit": 988,
+    "model_selection": 594,
+    "checkpoint": 396
+  },
+  "family_weights": {
+    "DeBERTa-v3-base": 0.11075077926583991,
+    "Jigsaw RoBERTa adapted": 0.3639844601356323,
+    "ModernBERT-base": 0.11003835355726739,
+    "TimeLMs 2022 base": 0.014098892295632527,
+    "TimeLMs 2022 large": 0.4011275147456279
+  },
+  "stacking_coefficients": {
+    "DeBERTa-v3-base": 0.018965270666037197,
+    "Jigsaw RoBERTa adapted": 0.30123464631164837,
+    "ModernBERT-base": 0.09905550845584292,
+    "TimeLMs 2022 base": 0.07356011845083041,
+    "TimeLMs 2022 large": 0.3654261079197706
+  },
+  "stacking_intercept": 0.3153887284624265,
+  "thresholds": {
+    "DeBERTa-v3-base (seed 42)": 0.4500000000000002,
+    "Jigsaw RoBERTa adapted (seed 42)": 0.7000000000000004,
+    "Jigsaw RoBERTa adapted (seed 43)": 0.5500000000000003,
+    "TimeLMs 2022 large (seed 42)": 0.5750000000000003,
+    "ModernBERT-base (seed 42)": 0.40000000000000013,
+    "ModernBERT-base (seed 43)": 0.5250000000000002,
+    "TimeLMs 2022 base (seed 42)": 0.5000000000000002,
+    "TimeLMs 2022 base (seed 43)": 0.42500000000000016,
+    "Jigsaw RoBERTa adapted seed mean": 0.6250000000000003,
+    "ModernBERT-base seed mean": 0.42500000000000016,
+    "TimeLMs 2022 base seed mean": 0.6000000000000003,
+    "Equal family probability ensemble": 0.5250000000000002,
+    "Equal family logit ensemble": 0.5250000000000002,
+    "Regularized family mixture": 0.6000000000000003,
+    "Regularized logit stacking": 0.4750000000000002
+  },
+  "completed_runs": [
+    {
+      "tag": "deberta_42",
+      "name": "DeBERTa-v3-base (seed 42)",
+      "checkpoint": "microsoft/deberta-v3-base",
+      "seed": 42,
+      "best_epoch": 2
+    },
+    {
+      "tag": "jigsaw_42",
+      "name": "Jigsaw RoBERTa adapted (seed 42)",
+      "checkpoint": "s-nlp/roberta_toxicity_classifier",
+      "seed": 42,
+      "best_epoch": 1
+    },
+    {
+      "tag": "jigsaw_43",
+      "name": "Jigsaw RoBERTa adapted (seed 43)",
+      "checkpoint": "s-nlp/roberta_toxicity_classifier",
+      "seed": 43,
+      "best_epoch": 3
+    },
+    {
+      "tag": "large_42",
+      "name": "TimeLMs 2022 large (seed 42)",
+      "checkpoint": "cardiffnlp/twitter-roberta-large-2022-154m",
+      "seed": 42,
+      "best_epoch": 2
+    },
+    {
+      "tag": "modernbert_42",
+      "name": "ModernBERT-base (seed 42)",
+      "checkpoint": "answerdotai/ModernBERT-base",
+      "seed": 42,
+      "best_epoch": 2
+    },
+    {
+      "tag": "modernbert_43",
+      "name": "ModernBERT-base (seed 43)",
+      "checkpoint": "answerdotai/ModernBERT-base",
+      "seed": 43,
+      "best_epoch": 1
+    },
+    {
+      "tag": "timelms_42",
+      "name": "TimeLMs 2022 base (seed 42)",
+      "checkpoint": "cardiffnlp/twitter-roberta-base-2022-154m",
+      "seed": 42,
+      "best_epoch": 2
+    },
+    {
+      "tag": "timelms_43",
+      "name": "TimeLMs 2022 base (seed 43)",
+      "checkpoint": "cardiffnlp/twitter-roberta-base-2022-154m",
+      "seed": 43,
+      "best_epoch": 1
+    }
+  ],
+  "limitation": "Official test had already been inspected in earlier experiments. This is a follow-up, not a fresh blind evaluation. Historical 83.20% is not a verified contemporary SOTA."
+}

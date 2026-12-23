@@ -1,0 +1,17 @@
+{
+  "model": "bsgcasa/toxic-talking-detector",
+  "revision": "32f69a5db7da2431468c59b6582f0493a210892a",
+  "sha256": "282f77171dd23c997b3a457bc1e81d999a1c5604008d6628e42b9dd628a766bd",
+  "source_training": "Jigsaw Civil Comments (~319K; model card self-report)",
+  "mapped_features": [
+    "toxicity",
+    "severe_toxicity",
+    "obscene",
+    "threat",
+    "insult",
+    "identity_attack",
+    "sexual_explicit"
+  ],
+  "mapping_fit_count": 396,
+  "elapsed_seconds": 40.94386839399999
+}

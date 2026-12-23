@@ -1,0 +1,5 @@
+split,total,NOT,OFF,mean_words,normalized_duplicates
+official_train,13240,8840,4400,22.31,51
+fit,11203,7478,3725,22.42,0
+validation,1978,1320,658,21.97,0
+official_test,860,620,240,24.38,12

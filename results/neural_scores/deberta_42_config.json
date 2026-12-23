@@ -1,0 +1,16 @@
+{
+  "name": "DeBERTa-v3-base",
+  "checkpoint": "microsoft/deberta-v3-base",
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch": 8,
+  "accum": 4,
+  "length": 96,
+  "seed": 42,
+  "effective_batch": 32,
+  "elapsed_seconds": 523.4942216219999,
+  "best_checkpoint_macro_f1": 0.8078143133462283,
+  "best_checkpoint_epoch": 2,
+  "training_set": "OLID fit only",
+  "checkpoint_type": "masked-language-model pretrained checkpoint"
+}

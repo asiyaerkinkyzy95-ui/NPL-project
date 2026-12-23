@@ -1,0 +1,17 @@
+{
+  "model": "Xenova/toxic-bert",
+  "revision": "65cbc2607cb7fad64f98d1e8a5a3d1f8577895fd",
+  "original_model": "unitary/toxic-bert",
+  "model_labels": [
+    "toxic",
+    "severe_toxic",
+    "obscene",
+    "threat",
+    "insult",
+    "identity_hate"
+  ],
+  "positive_index": 0,
+  "mapping_fit_count": 396,
+  "elapsed_seconds": 128.27796415900002,
+  "sha256": "620012c9bed13e3c58b9c959d160d955ff033a1a27528212b9da5b0aa4ac3f73"
+}
